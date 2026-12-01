@@ -1,10 +1,17 @@
 /**
  * Subagent exports
  *
- * TODO: Export all your agent definitions here
- *
- * Example:
- * export { codeQualityAnalyzer } from './code-quality-analyzer';
- * export { testCoverageAnalyzer } from './test-coverage-analyzer';
- * export { refactoringSuggester } from './refactoring-suggester';
+ * Exports agent invocation functions for use in the orchestrator
  */
+
+export {
+  analyzeCodeQuality
+} from './code-quality-analyzer';
+
+export {
+  analyzeTestCoverage
+} from './test-coverage-analyzer';
+
+export {
+  suggestRefactorings
+} from './refactoring-suggester';
